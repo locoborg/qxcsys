@@ -1,0 +1,23 @@
+<table class="bills" cellspacing="3" cellpadding="2" bgcolor="#AAFFAA"><tr>
+<td class="bHdr" align="center">Monedas</td>
+<td class="bHdr" align="center">Billetes</td>
+</tr><tr>
+<td valign="top">
+$0.10x <input class="num" id="XYZM0"  mul="0.10" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+$0.50x <input class="num" id="XYZM1"  mul="0.50" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+$1 &nbsp; &nbsp; x <input class="num" id="XYZM2"  mul="1" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+$2 &nbsp; &nbsp; x <input class="num" id="XYZM3"  mul="2" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+$5 &nbsp; &nbsp; x <input class="num" id="XYZM4"  mul="5" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+$10 &nbsp;&nbsp;x <input class="num" id="XYZM5"  mul="10" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+$20 &nbsp;&nbsp;x <input class="num" id="XYZM6"  mul="20" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+</td><td valign="top">
+$20 &nbsp; &nbsp; &nbsp; x <input class="num" id="XYZB0"  mul="20" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+$50 &nbsp; &nbsp; &nbsp; x <input class="num" id="XYZB1"  mul="50" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+$100 &nbsp; &nbsp; x <input class="num" id="XYZB2"  mul="100" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+$200 &nbsp; &nbsp; x <input class="num" id="XYZB3"  mul="200" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+$500 &nbsp; &nbsp; x <input class="num" id="XYZB4"  mul="500" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+$1,000&nbsp;&nbsp;x <input class="num" id="XYZB5"  mul="1000" maxlength="7" value="0" size="7" onkeydown="return getNum(event)" onkeyup="calc('XYZ')" /><br >
+</td>
+</tr><tr>
+<td class="bFdr" align="center" colspan="2">Total = <span id="XYZTot" style="color:#FF0000;">$0.00</span></td>
+</tr></table>
