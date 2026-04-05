@@ -25,13 +25,3 @@
 * **Architecture:** Designed to handle multiple distributed centers with a centralized database for transactional integrity.
 * **Precision Tracking:** Optimized for financial accuracy, ensuring the "Actual Amount" always matches the physical inventory.
 * **Live Integration:** Real-time updates for both administrative monitoring and currency market fluctuations.
-
----
-
-## 📦 Getting Started
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone [https://github.com/innovawer/quantum-exchange.git](https://github.com/innovawer/quantum-exchange.git)
