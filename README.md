@@ -25,3 +25,4 @@
 * **Architecture:** Designed to handle multiple distributed centers with a centralized database for transactional integrity.
 * **Precision Tracking:** Optimized for financial accuracy, ensuring the "Actual Amount" always matches the physical inventory.
 * **Live Integration:** Real-time updates for both administrative monitoring and currency market fluctuations.
+* **Tecnology Stack:** LAMP, Javascript, jQuery
